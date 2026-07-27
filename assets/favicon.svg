@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Steady Validator">
+  <rect width="32" height="32" rx="7" fill="#1f385b"/>
+  <path d="M8 10.5h4.4L16 20l3.6-9.5H24L17.7 26h-3.4L8 10.5z" fill="#1c83d5"/>
+  <path d="M9 7h14" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+</svg>
